@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | WrapJoy</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <style>
+        .banner img{
+            width: 100%;
+            height: auto;
+        }
+        .shop{
+            width: 100%;
+            height: 2700px;
+            background-color: rgb(0, 0, 0);
+            color: white;
+        }
+        .shop h1{
+            text-align: center;
+            font-size: 50px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            padding-top: 40px;
+        }
+        /* Media Queries for Responsive Design */
+
+/* Tablets and smaller desktops */
+@media (max-width: 1200px) {
+    #cards {
+        width: 28%;
+        margin-left: 3%;
+        margin-right: 3%;
+    }
+    
+    .shop {
+        height: auto;
+        padding-bottom: 50px;
+    }
+}
+
+/* Medium Tablets */
+@media (max-width: 992px) {
+    #cards {
+        width: 45%;
+        margin-left: 2.5%;
+        margin-right: 2.5%;
+    }
+    
+    .shop {
+        height: auto;
+        padding-bottom: 40px;
+    }
+    
+    .shop h1 {
+        font-size: 40px;
+    }
+}
+
+/* Tablets and large mobiles */
+@media (max-width: 768px) {
+    #cards {
+        width: 90%;
+        margin-left: 5%;
+        margin-right: 5%;
+        float: none;
+        margin-bottom: 25px;
+    }
+    
+    .shop {
+        height: auto;
+    }
+    
+    .shop h1 {
+        font-size: 32px;
+        padding: 25px 15px 15px;
+    }
+    
+    footer {
+        flex-direction: column;
+        height: auto;
+        padding: 30px 20px;
+    }
+    
+    .f1, .f2 {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+    
+    .f1 h2, .f1 h3, .f2 h4 {
+        text-align: center;
+    }
+    
+    .f1 h5 {
+        text-align: center;
+        padding: 0 10px;
+    }
+    
+    .f1 ul {
+        text-align: center;
+        padding: 0;
+    }
+}
+
+/* Mobile devices */
+@media (max-width: 576px) {
+    #cards {
+        width: 94%;
+        margin-left: 3%;
+        margin-right: 3%;
+    }
+    
+    .shop h1 {
+        font-size: 28px;
+    }
+    
+    .f3 h5 {
+        font-size: 14px;
+        padding: 0 10px;
+        text-align: center;
+    }
+}
+
+/* Small mobile devices */
+@media (max-width: 400px) {
+    .shop h1 {
+        font-size: 24px;
+    }
+    
+    #cards {
+        width: 96%;
+        margin-left: 2%;
+        margin-right: 2%;
+    }
+}
+
+/* Clear float for mobile layouts */
+@media (max-width: 768px) {
+    .shop::after {
+        content: "";
+        display: table;
+        clear: both;
+    }
+}
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">WrapJoy</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" id="nav" aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active " id="nav1" aria-current="page" href="shop.html">Shop</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active " id="nav1" aria-current="page" href="aboutus.html">About Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active " id="nav1" aria-current="page" href="contactus.html">Contact Us</a>
+        </li>
+        <li class="nav-item " id="nav1">
+          <a class="nav-link active" aria-current="page" href="login.html">Login</a>
+        </li>
+        <li class="nav-item" id="nav1">
+          <a class="nav-link active" aria-current="page" href="signup.html">Sign Up</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="banner">
+    <img src="images/Collection_banner_75183a96-648f-4b8f-be8f-ddca1ba698ae_1903x445.webp" alt="">
+</div>
+
+<div class="shop">
+    <h1>Featured Products</h1>
+    <div  id="cards">
+            <div class="pic">
+                <img src="images/gratitudebox_f4beaf7a-64e7-4acd-a2ef-8a536b0125c8_720x.webp" alt="">
+            </div>
+            <div class="text">
+                <h5>Gratitude Box</h5>
+                <h4>PKR 4,100</h4>
+                <button type="button" class="btn btn-outline-dark">Add To Cart</button>
+            </div>
+        </div> 
+        <div  id="cards">
+            <div class="pic">
+                <img src="images/Happyholidayhamperimage1_bb88a75e-702d-4d5f-9227-3c0f70292b4b_720x.webp" alt="">
+            </div>
+            <div class="text">
+                <h5>Happy Holidays Hamper</h5>
+                <h4>PKR 5,550</h4>
+                <button type="button" class="btn btn-outline-dark">Add To Cart</button>
+            </div>
+        </div>
+         <div  id="cards">
+            <div class="pic">
+                <img src="images/Indulgence_gift_set_image_3_720x.webp" alt="">
+            </div>
+            <div class="text">
+                <h5>Indulgence Gift Set</h5>
+                <h4>PKR 6,700</h4>
+                <button type="button" class="btn btn-outline-dark">Add To Cart</button>
+            </div>
+        </div>
+         <div  id="cards">
+            <div class="pic">
+                <img src="images/trulyluxehamper_7dc3fd08-c76f-457c-ac27-8f3a6318e598_720x.webp" alt="">
+            </div>
+            <div class="text">
+                <h5>Truly Luxe Hamper</h5>
+                <h4>PKR 27,200</h4>
+                <button type="button" class="btn btn-outline-dark">Add To Cart</button>
+            </div>
+        </div>
+        <div  id="cards">
+            <div class="pic">
+                <img src="images/Newyearcelebrationhamperimage1_5a32b9e1-4601-4fc8-98c5-6192a76eb584_720x.webp" alt="">
+            </div>
+            <div class="text">
+                <h5>New Year Celebration Hamper</h5>
+                <h4>PKR 6,900</h4>
+                <button type="button" class="btn btn-outline-dark">Add To Cart</button>
+            </div>
+        </div>
+        <div  id="cards">
+            <div class="pic">
+                <img src="images/welcome-baby-boy-hamper_720x.webp" alt="">
+            </div>
+            <div class="text">
+                <h5>Welcome, Baby Boy Hamper</h5>
+                <h4>PKR 6,550</h4>
+                <button type="button" class="btn btn-outline-dark">Add To Cart</button>
+            </div>
+        </div>
+        <div  id="cards">
+            <div class="pic">
+                <img src="images/its-a-boy-hamper_720x.webp" alt="">
+            </div>
+            <div class="text">
+                <h5>'It's a BOY' Hamper</h5>
+                <h4>PKR 7,400</h4>
+                <button type="button" class="btn btn-outline-dark">Add To Cart</button>
+            </div>
+        </div>
+        <div  id="cards">
+            <div class="pic">
+                <img src="images/welcome-baby-girl-hamper_720x.webp" alt="">
+            </div>
+            <div class="text">
+                <h5>Welcome, Baby Girl Hamper</h5>
+                <h4>PKR 6,550</h4>
+                <button type="button" class="btn btn-outline-dark">Add To Cart</button>
+            </div>
+        </div>
+        <div  id="cards">
+            <div class="pic">
+                <img src="images/Clientappreciationhamper2_720x.webp" alt="">
+            </div>
+            <div class="text">
+                <h5>Client Appreciation Gift Box</h5>
+                <h4>PKR 19,750</h4>
+                <button type="button" class="btn btn-outline-dark">Add To Cart</button>
+            </div>
+        </div>
+        <div  id="cards">
+            <div class="pic">
+                <img src="images/mandalahamper_720x.webp" alt="">
+            </div>
+            <div class="text">
+                <h5>Mandala Hamper</h5>
+                <h4>PKR 7,950</h4>
+                <button type="button" class="btn btn-outline-dark">Add To Cart</button>
+            </div>
+        </div>
+        <div  id="cards">
+            <div class="pic">
+                <img src="images/signaturegoldhamper_6204ef50-9091-42c6-9820-7d6fb3dec572_720x.webp" alt="">
+            </div>
+            <div class="text">
+                <h5>Signature Gold Hamper</h5>
+                <h4>PKR 8,550</h4>
+                <button type="button" class="btn btn-outline-dark">Add To Cart</button>
+            </div>
+        </div>
+        <div  id="cards">
+            <div class="pic">
+                <img src="images/onyx-hamper-600x528_720x.jpg" alt="">
+            </div>
+            <div class="text">
+                <h5>Best Wishes Hamper</h5>
+                <h4>PKR 4,800</h4>
+                <button type="button" class="btn btn-outline-dark">Add To Cart</button>
+            </div>
+        </div>
+        <div  id="cards">
+            <div class="pic">
+                <img src="images/Xmassignaturehamper_720x.webp" alt="">
+            </div>
+            <div class="text">
+                <h5>Xmas Signature Hamper</h5>
+                <h4>PKR 8,350</h4>
+                <button type="button" class="btn btn-outline-dark">Add To Cart</button>
+            </div>
+        </div>
+        <div  id="cards">
+            <div class="pic">
+                <img src="images/festivegourmetbasket-01_720x.webp" alt="">
+            </div>
+            <div class="text">
+                <h5>Festive Gourmet Basket</h5>
+                <h4>PKR 10,700</h4>
+                <button type="button" class="btn btn-outline-dark">Add To Cart</button>
+            </div>
+        </div>
+        <div  id="cards">
+            <div class="pic">
+                <img src="images/blackandgoldhamper_4a7dedd7-2dc3-4583-bfc3-61eb138b8de3_720x.webp" alt="">
+            </div>
+            <div class="text">
+                <h5>Black & Gold Hamper</h5>
+                <h4>PKR 7,600</h4>
+                <button type="button" class="btn btn-outline-dark">Add To Cart</button>
+            </div>
+        </div>
+        <div  id="cards">
+            <div class="pic">
+                <img src="images/Diabeticfriendlyhamper36_720x.webp" alt="">
+            </div>
+            <div class="text">
+                <h5>Diabetic Friendly Hamper</h5>
+                <h4>PKR 9,400</h4>
+                <button type="button" class="btn btn-outline-dark">Add To Cart</button>
+            </div>
+        </div>
+        <div  id="cards">
+            <div class="pic">
+                <img src="images/willow_weave_image_2_720x.webp" alt="">
+            </div>
+            <div class="text">
+                <h5>Willow Weave Box</h5>
+                <h4>PKR 7,650</h4>
+                <button type="button" class="btn btn-outline-dark">Add To Cart</button>
+            </div>
+        </div>
+        <div  id="cards">
+            <div class="pic">
+                <img src="images/70_darkchocolateboximage2_720x.webp" alt="">
+            </div>
+            <div class="text">
+                <h5>Dark Choc Lovers Gift Box</h5>
+                <h4>PKR 4,950</h4>
+                <button type="button" class="btn btn-outline-dark">Add To Cart</button>
+            </div>
+        </div>
+        <div  id="cards">
+            <div class="pic">
+                <img src="images/rosewood_box_image_1_720x.webp" alt="">
+            </div>
+            <div class="text">
+                <h5>Rosewood Box</h5>
+                <h4>PKR 18,900</h4>
+                <button type="button" class="btn btn-outline-dark">Add To Cart</button>
+            </div>
+        </div>
+        <div  id="cards">
+            <div class="pic">
+                <img src="images/10-Silver_gold_leather_12pcs_720x.webp" alt="">
+            </div>
+            <div class="text">
+                <h5>Classic Gold Leather</h5>
+                <h4>PKR 3,300</h4>
+                <button type="button" class="btn btn-outline-dark">Add To Cart</button>
+            </div>
+        </div>
+    </div>
+
+<footer>
+    <div class="f1">
+        <h2>WrapJoy</h2>
+        <h5>WrapJoy makes every moment special with thoughtfully curated gifts and premium wrapping.We combine quality, creativity, and reliable delivery to turn your emotions into perfect surprises.</h5>
+    </div>
+    <div class="f1">
+        <h3>Quick Links</h3>
+        <ul>
+            <a href="index.html"><li>Home</li></a>
+            <a href="#"><li>Shop</li></a>
+            <a href="aboutus.html"><li>About Us</li></a>
+            <a href="contactus.html"><li>Contact Us</li></a>
+            <a href="login.html"><li>Login</li></a>
+            <a href="signup.html"><li>Sign Up</li></a>
+        </ul>
+    </div>
+    <div class="f2">
+        <h4>Contact Us</h4>
+        <form>
+            <input type="email" class="form-control" placeholder="Email">
+            <br>
+            <input type="text" class="form-control" id="textarea" placeholder="Message">
+            <br>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+</footer>
+<div class="f3">
+        <h5>© 2024 WrapJoy. All rights reserved.</h5>
+    </div>
+    
+
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+</body>
+</html>

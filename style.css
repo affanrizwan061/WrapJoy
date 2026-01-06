@@ -1,0 +1,728 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.navbar a{
+    color: white !important;
+}
+.container-fluid a:hover{
+    color: #CCCCCC !important;
+}
+.navbar-brand{
+    padding-left: 50px !important;
+    font-size: 25px !important;
+}
+#nav{
+    margin-left: 250px !important;
+}
+#nav1{
+    margin-left: 100px !important;
+}
+main{
+    width: 100%;
+    height: 500px;
+    background-color: black;
+}
+.back{
+    width: 100%;
+    height: 500px;
+    position: absolute;
+}
+.back img{
+    width: 100%;
+    height: 500px;
+}
+.front{
+    width: 100%;
+    height: 500px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.644);
+    position: relative;
+}
+.front h1{
+    text-align: center;
+    padding-top: 100px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 50px;
+}
+.front h4{
+    text-align: center;
+    font-size: 70px;
+    font-family: "Imperial Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+.new{
+    width: 100%;
+    height: 650px;
+    background-color: rgba(0, 0, 0, 0.993);
+    color: white;
+}
+.new h1{
+    text-align: center;
+    padding-top: 50px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 50px;
+    color: white;
+}
+#cards{
+    width: 350px;
+    height: 450px;
+    margin-top: 50px;
+    margin-left: 40px;
+    border-radius: 10px;
+    float: left;
+    border-radius: 10px;
+}
+#cards button{
+    color: white;
+}
+.pic{
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+}
+.pic img{
+    width: 100%;
+    height: 300px;
+    transition: all 0.5s ease;
+}
+.pic img:hover{
+    transform: scale(1.1);
+    transition: all 0.5s ease;
+    cursor: pointer;
+}
+.text{
+    width: 100%;
+    height: 150px;
+    text-align: center;
+}
+.text h5{
+    padding-top: 10px;
+}
+.about{
+    width: 100%;
+    height: 500px;
+    background-color: lightgray;
+    background-image: url("images/caley-dimmock-_HCpwe1-Prc-unsplash.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+.about h1{
+    text-align: center;
+    padding-top: 100px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 50px;
+}
+.about h4{
+    text-align: center;
+    padding-left: 450px;
+    padding-right: 400px;
+    padding-top: 30px;
+}
+.about button{
+    margin-left: 46%;
+    margin-top: 30px;
+}
+.reviews{
+    width: 100%;
+    height: 400px;
+    background-color: lightgray;    
+}
+.reviews h1{
+    text-align: center;
+    padding-top: 50px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 50px;
+    color: rgb(0, 0, 0);
+}
+.r1{
+    width: 25%;
+    height: 180px;
+    float: left;
+    margin-left: 100px;
+    margin-top: 30px;
+    border-radius: 10px;
+
+    box-shadow: 2px 2px 10px rgb(0, 0, 0);
+}
+.r1:hover{
+    cursor: pointer;
+    transform: translateY(-5px);
+}
+.r1 h5{
+    text-align: center;
+    padding-top: 40px;
+}
+.r1 h4{
+    text-align: center;
+    padding-top: 20px;
+}
+footer{
+    width: 100%;
+    height: 350px;
+    background-color: rgb(0, 0, 0);
+}
+.f1{
+    width: 25%;
+    height: 300px;
+    float: left;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+.f1{
+    padding-left: 20px;
+    padding-top: 30px;
+    color: white;
+}
+.f1 h5{
+    padding-top: 20px;
+    padding-right: 40px;
+    font-weight: 200;
+    color: white;
+}
+.f1 h3{
+    padding-top: 10px;
+    padding-left: 20px;
+}
+.f1 ul li{
+    list-style: none;
+    padding-top: 10px;
+    padding-left: 10px;
+}
+.f1 a{
+    text-decoration: none;
+    color: white;
+}
+.f2{
+    width: 40%;   
+    height: 300px;
+    float: left;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+.f2 h4{
+    color: white;
+    padding-top: 20px;
+    padding-left: 50px;
+}
+.f2 input{
+    width: 70%;
+    margin-left: 20px;
+    margin-top: 30px;
+}
+#textarea{
+    height: 100px;
+    margin-top: 5px !important;
+    padding-bottom: 60px;
+}
+.f2 button{
+    width: 70%;
+    height: 30px;
+    margin-left: 20px;
+    border-radius: 5px;
+    border: none;
+    background-color: lightgray;
+}
+.f2 button:hover{
+    cursor: pointer;
+    background-color: rgba(182, 182, 182, 0.911);
+    color: white;
+}
+.f3{
+    height: 50px;
+    background-color: rgb(7, 7, 7);
+    color: white;
+    text-align: center;
+}
+.f3 h5{
+    font-weight: 300;
+}
+/* Existing CSS remains the same until the end... */
+.navbar a{
+    color: white !important;
+}
+.navbar-brand{
+    padding-left: 50px !important;
+    font-size: 25px !important;
+}
+#nav{
+    margin-left: 250px !important;
+}
+#nav1{
+    margin-left: 100px !important;
+}
+main{
+    width: 100%;
+    height: 500px;
+    background-color: black;
+}
+.back{
+    width: 100%;
+    height: 500px;
+    position: absolute;
+}
+.back img{
+    width: 100%;
+    height: 500px;
+}
+.front{
+    width: 100%;
+    height: 500px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.644);
+    position: relative;
+}
+.front h1{
+    text-align: center;
+    padding-top: 100px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 50px;
+}
+.front h4{
+    text-align: center;
+    font-size: 70px;
+    font-family: "Imperial Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+.new{
+    width: 100%;
+    height: 650px;
+    background-color: rgba(0, 0, 0, 0.993);
+    color: white;
+}
+.new h1{
+    text-align: center;
+    padding-top: 50px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 50px;
+    color: white;
+}
+#cards{
+    width: 350px;
+    height: 450px;
+    margin-top: 50px;
+    margin-left: 40px;
+    border-radius: 10px;
+    float: left;
+    border-radius: 10px;
+}
+#cards button{
+    color: white;
+}
+.pic{
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+}
+.pic img{
+    width: 100%;
+    height: 300px;
+    transition: all 0.5s ease;
+}
+.pic img:hover{
+    transform: scale(1.1);
+    transition: all 0.5s ease;
+    cursor: pointer;
+}
+.text{
+    width: 100%;
+    height: 150px;
+    text-align: center;
+}
+.text h5{
+    padding-top: 10px;
+}
+.about{
+    width: 100%;
+    height: 500px;
+    background-color: lightgray;
+    background-image: url("images/caley-dimmock-_HCpwe1-Prc-unsplash.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+.about h1{
+    text-align: center;
+    padding-top: 100px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 50px;
+}
+.about h4{
+    text-align: center;
+    padding-left: 450px;
+    padding-right: 400px;
+    padding-top: 30px;
+}
+.about button{
+    margin-left: 46%;
+    margin-top: 30px;
+}
+.reviews{
+    width: 100%;
+    height: 400px;
+    background-color: lightgray;    
+}
+.reviews h1{
+    text-align: center;
+    padding-top: 50px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 50px;
+    color: rgb(0, 0, 0);
+}
+.r1{
+    width: 25%;
+    height: 180px;
+    float: left;
+    margin-left: 100px;
+    margin-top: 30px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px rgb(0, 0, 0);
+}
+.r1:hover{
+    cursor: pointer;
+    transform: translateY(-5px);
+}
+.r1 h5{
+    text-align: center;
+    padding-top: 40px;
+}
+.r1 h4{
+    text-align: center;
+    padding-top: 20px;
+}
+footer{
+    width: 100%;
+    height: 350px;
+    background-color: rgb(19, 18, 18);
+}
+.f1{
+    width: 25%;
+    height: 300px;
+    float: left;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+.f1{
+    padding-left: 20px;
+    padding-top: 30px;
+    color: white;
+}
+.f1 h5{
+    padding-top: 20px;
+    padding-right: 40px;
+    font-weight: 200;
+    color: white;
+}
+.f1 h3{
+    padding-top: 10px;
+    padding-left: 20px;
+}
+.f1 ul li{
+    list-style: none;
+    padding-top: 10px;
+    padding-left: 10px;
+}
+.f1 a{
+    text-decoration: none;
+    color: white;
+}
+.f2{
+    width: 40%;   
+    height: 300px;
+    float: left;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+.f2 h4{
+    color: white;
+    padding-top: 20px;
+    padding-left: 50px;
+}
+.f2 input{
+    width: 70%;
+    margin-left: 20px;
+    margin-top: 30px;
+}
+#textarea{
+    height: 100px;
+    margin-top: 5px !important;
+    padding-bottom: 60px;
+}
+.f2 button{
+    width: 70%;
+    height: 30px;
+    margin-left: 20px;
+    border-radius: 5px;
+    border: none;
+    background-color: lightgray;
+}
+.f2 button:hover{
+    cursor: pointer;
+    background-color: rgba(182, 182, 182, 0.911);
+    color: white;
+}
+.f3{
+    height: 50px;
+    background-color: rgb(19, 18, 18);
+    color: white;
+    text-align: center;
+}
+.f3 h5{
+    font-weight: 300;
+}
+
+/* ========== MEDIA QUERIES ========== */
+
+/* Tablet Devices (768px - 1024px) */
+@media (max-width: 1024px) {
+    /* Navigation */
+    #nav, #nav1 {
+        margin-left: 30px !important;
+    }
+    .navbar-brand {
+        padding-left: 20px !important;
+    }
+    
+    /* Hero Section */
+    .front h1 {
+        font-size: 40px;
+        padding-top: 150px;
+    }
+    .front h4 {
+        font-size: 50px;
+    }
+    
+    /* New Arrivals */
+    .new {
+        height: auto;
+        padding-bottom: 50px;
+    }
+    #cards {
+        width: 45%;
+        margin-left: 3%;
+        margin-right: 2%;
+    }
+    
+    /* About Section */
+    .about h4 {
+        padding-left: 100px;
+        padding-right: 100px;
+    }
+    .about button {
+        margin-left: 43%;
+    }
+    
+    /* Reviews */
+    .reviews {
+        height: auto;
+        padding-bottom: 50px;
+    }
+    .r1 {
+        width: 40%;
+        margin-left: 6%;
+        margin-bottom: 30px;
+    }
+    
+    /* Footer */
+    footer {
+        height: auto;
+        padding-bottom: 20px;
+    }
+    .f1, .f2 {
+        width: 40%;
+        float: none;
+        display: inline-block;
+        vertical-align: top;
+        margin-left: 5%;
+        margin-right: 5%;
+    }
+    .f2 {
+        width: 80%;
+        margin: 30px auto;
+        float: none;
+        display: block;
+    }
+}
+
+/* Mobile Devices (up to 768px) */
+@media (max-width: 768px) {
+    /* Navigation */
+    #nav, #nav1 {
+        margin-left: 0 !important;
+        text-align: center;
+    }
+    .navbar-nav {
+        text-align: center;
+    }
+    
+    /* Hero Section */
+    main, .back, .back img, .front {
+        height: 300px;
+    }
+    .front h1 {
+        font-size: 30px;
+        padding-top: 80px;
+    }
+    .front h4 {
+        font-size: 35px;
+    }
+    
+    /* New Arrivals */
+    .new {
+        height: auto;
+    }
+    .new h1 {
+        font-size: 35px;
+        padding-top: 30px;
+    }
+    #cards {
+        width: 90%;
+        margin: 30px auto;
+        float: none;
+    }
+    
+    /* About Section */
+    .about {
+        height: auto;
+        padding: 50px 0;
+        background-attachment: scroll;
+    }
+    .about h1 {
+        font-size: 35px;
+        padding-top: 30px;
+    }
+    .about h4 {
+        padding-left: 20px;
+        padding-right: 20px;
+        font-size: 16px;
+    }
+    .about button {
+        margin-left: 35%;
+        margin-bottom: 30px;
+    }
+    
+    /* Reviews */
+    .reviews h1 {
+        font-size: 35px;
+        padding-top: 30px;
+    }
+    .r1 {
+        width: 90%;
+        margin: 20px auto;
+        float: none;
+    }
+    
+    /* Footer */
+    .f1, .f2 {
+        width: 90%;
+        margin: 20px auto;
+        float: none;
+        display: block;
+    }
+    .f2 input {
+        width: 90%;
+        margin-left: 5%;
+    }
+    .f2 button {
+        width: 90%;
+        margin-left: 5%;
+    }
+    .f2 h4 {
+        padding-left: 0;
+        text-align: center;
+    }
+    
+    /* Footer Links */
+    .f1 ul {
+        text-align: center;
+        padding-left: 0;
+    }
+    .f1 h3, .f1 h2 {
+        text-align: center;
+    }
+    .f1 h5 {
+        padding-right: 20px;
+        text-align: center;
+    }
+}
+
+/* Small Mobile Devices (up to 480px) */
+@media (max-width: 480px) {
+    /* Hero Section */
+    .front h1 {
+        font-size: 25px;
+    }
+    .front h4 {
+        font-size: 30px;
+    }
+    
+    /* All Sections Headers */
+    .new h1, .about h1, .reviews h1 {
+        font-size: 28px;
+    }
+    
+    /* About Section */
+    .about h4 {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+    .about button {
+        margin-left: 30%;
+    }
+    
+    /* Product Cards */
+    .text h5 {
+        font-size: 16px;
+    }
+    .text h4 {
+        font-size: 18px;
+    }
+    
+    /* Reviews */
+    .r1 h5 {
+        font-size: 14px;
+        padding-top: 20px;
+    }
+    .r1 h4 {
+        font-size: 16px;
+    }
+    
+    /* Footer */
+    .f1 h2 {
+        font-size: 24px;
+    }
+    .f1 h3 {
+        font-size: 20px;
+    }
+    .f1 h5 {
+        font-size: 14px;
+    }
+    
+    .f3 h5 {
+        font-size: 12px;
+        padding: 15px 10px;
+    }
+}
+
+/* Landscape Mode for Mobile */
+@media (max-height: 500px) and (orientation: landscape) {
+    main, .back, .back img, .front {
+        height: 300px;
+    }
+    .front h1 {
+        padding-top: 80px;
+    }
+    
+    .new {
+        height: auto;
+        padding-bottom: 30px;
+    }
+    
+    .about {
+        height: auto;
+        padding: 30px 0;
+    }
+}

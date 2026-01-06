@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | WrapJoy</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        .hero {
+            background-color: #000;
+            background-size: cover;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+        }
+
+        .contact-section {
+            padding: 60px 0;
+            background-color: lightgray;
+        }
+
+        .contact-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .contact-info, .contact-form {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-info h2 {
+            font-size: 28px;
+            margin-bottom: 30px;
+            color: #2c3e50;
+        }
+
+        .contact-info .info-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .contact-info .info-item i {
+            font-size: 24px;
+            color: #000;
+            margin-right: 15px;
+            width: 30px;
+        }
+
+        .contact-info .info-item h5 {
+            font-size: 18px;
+            margin-bottom: 5px;
+            color: #2c3e50;
+        }
+
+        .contact-info .info-item p {
+            color: #7f8c8d;
+        }
+
+        .contact-form h2 {
+            font-size: 28px;
+            margin-bottom: 30px;
+            color: #2c3e50;
+            text-align: center;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-row {
+            display: flex;
+            gap: 20px;
+        }
+
+        .form-row .form-group {
+            flex: 1;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .form-control:focus {
+            border-color: #3498db;
+            box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.25);
+            outline: none;
+        }
+
+        textarea.form-control {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .btn-submit {
+            width: 100%;
+            padding: 12px;
+            background-color: #000;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn-submit:hover {
+            background-color: #292828;
+        }
+        /* Media Queries for Responsive Design */
+
+/* Large Tablets and small desktops */
+@media (max-width: 1200px) {
+    .contact-container {
+        max-width: 95%;
+    }
+}
+
+/* Tablets */
+@media (max-width: 992px) {
+    .hero {
+        height: 300px;
+    }
+    
+    .hero h1 {
+        font-size: 40px;
+    }
+    
+    .contact-section {
+        padding: 40px 0;
+    }
+    
+    .contact-container {
+        max-width: 100%;
+        padding: 0 15px;
+    }
+    
+    .row {
+        flex-direction: column;
+    }
+    
+    .col-lg-5, .col-lg-7 {
+        width: 100%;
+    }
+    
+    .col-lg-5.mb-4 {
+        margin-bottom: 30px !important;
+    }
+    
+    .contact-info, .contact-form {
+        padding: 30px;
+    }
+}
+
+/* Mobile devices */
+@media (max-width: 768px) {
+    .hero {
+        height: 250px;
+    }
+    
+    .hero h1 {
+        font-size: 32px;
+    }
+    
+    .contact-section {
+        padding: 30px 0;
+    }
+    
+    .contact-info h2, .contact-form h2 {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+    
+    .contact-info, .contact-form {
+        padding: 25px;
+    }
+    
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+    
+    .form-row .form-group {
+        margin-bottom: 15px;
+    }
+    
+    .info-item h5 {
+        font-size: 16px;
+    }
+    
+    .info-item p {
+        font-size: 14px;
+    }
+    
+    .form-control {
+        font-size: 14px;
+        padding: 10px 12px;
+    }
+    
+    textarea.form-control {
+        min-height: 100px;
+    }
+    
+    .btn-submit {
+        font-size: 16px;
+        padding: 10px;
+    }
+    
+    /* Footer adjustments */
+    footer {
+        flex-direction: column;
+        height: auto;
+        padding: 30px 20px;
+    }
+    
+    .f1, .f2 {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+    
+    .f1 h2, .f1 h3, .f2 h4 {
+        text-align: center;
+    }
+    
+    .f1 h5 {
+        text-align: center;
+        padding: 0 10px;
+    }
+    
+    .f1 ul {
+        text-align: center;
+        padding: 0;
+    }
+}
+
+/* Small mobile devices */
+@media (max-width: 576px) {
+    .hero {
+        height: 200px;
+    }
+    
+    .hero h1 {
+        font-size: 28px;
+        padding: 0 15px;
+        text-align: center;
+    }
+    
+    .contact-info, .contact-form {
+        padding: 20px 15px;
+    }
+    
+    .contact-info h2, .contact-form h2 {
+        font-size: 22px;
+        text-align: center;
+    }
+    
+    .info-item {
+        margin-bottom: 15px;
+    }
+    
+    .info-item i {
+        font-size: 20px;
+        margin-right: 10px;
+    }
+    
+    .btn-submit {
+        font-size: 15px;
+    }
+    
+    .f3 h5 {
+        font-size: 14px;
+        padding: 0 10px;
+        text-align: center;
+    }
+}
+
+/* Very small devices */
+@media (max-width: 400px) {
+    .hero {
+        height: 180px;
+    }
+    
+    .hero h1 {
+        font-size: 24px;
+    }
+    
+    .contact-info h2, .contact-form h2 {
+        font-size: 20px;
+    }
+    
+    .info-item h5 {
+        font-size: 15px;
+    }
+    
+    .info-item p {
+        font-size: 13px;
+    }
+    
+    .form-control {
+        font-size: 13px;
+    }
+    
+    .btn-submit {
+        font-size: 14px;
+        padding: 8px;
+    }
+}
+
+/* Landscape mode for mobile */
+@media (max-height: 600px) and (orientation: landscape) {
+    .hero {
+        height: 200px;
+    }
+    
+    .contact-section {
+        padding: 20px 0;
+    }
+}
+
+/* High-resolution displays */
+@media (min-width: 1400px) {
+    .contact-container {
+        max-width: 1300px;
+    }
+}
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">WrapJoy</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" id="nav" aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active " id="nav1" aria-current="page" href="shop.html">Shop</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active " id="nav1" aria-current="page" href="aboutus.html">About Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active " id="nav1" aria-current="page" href="contactus.html">Contact Us</a>
+        </li>
+        <li class="nav-item " id="nav1">
+          <a class="nav-link active" aria-current="page" href="login.html">Login</a>
+        </li>
+        <li class="nav-item" id="nav1">
+          <a class="nav-link active" aria-current="page" href="signup.html">Sign Up</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+    <section class="hero">
+        <h1>Contact Us</h1>
+    </section>
+
+    <section class="contact-section">
+        <div class="contact-container">
+            <div class="row">
+                <div class="col-lg-5 mb-4">
+                    <div class="contact-info">
+                        <h2>Get in Touch</h2>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h5>Phone</h5>
+                                <p>+92 4270925080</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h5>Email</h5>
+                                <p>wrapjoy@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fab fa-facebook"></i>
+                            <div>
+                                <h5>Facebook</h5>
+                                <p>wrapjoy.official</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fab fa-instagram"></i>
+                            <div>
+                                <h5>Instagram</h5>
+                                <p>wrapjoy.official</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="contact-form">
+                        <h2>Send Us a Message</h2>
+                        <form id="contactForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <input type="text" class="form-control" placeholder="First Name" required id="firstName">
+                                </div>
+                                <div class="form-group">
+                                    <input type="text" class="form-control" placeholder="Last Name" required id="lastName">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" class="form-control" placeholder="Email" required id="email">
+                            </div>
+                            <div class="form-group">
+                                <textarea class="form-control" placeholder="Your Message" required id="message"></textarea>
+                            </div>
+                            <button type="submit" class="btn-submit" onclick="get_data(event)">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+    <div class="f1">
+        <h2>WrapJoy</h2>
+        <h5>WrapJoy makes every moment special with thoughtfully curated gifts and premium wrapping.We combine quality, creativity, and reliable delivery to turn your emotions into perfect surprises.</h5>
+    </div>
+    <div class="f1">
+        <h3>Quick Links</h3>
+        <ul>
+            <a href="index.html"><li>Home</li></a>
+            <a href="shop.html"><li>Shop</li></a>
+            <a href="aboutus.html"><li>About Us</li></a>
+            <a href="#"><li>Contact Us</li></a>
+            <a href="login.html"><li>Login</li></a>
+            <a href="signup.html"><li>Sign Up</li></a>
+        </ul>
+    </div>
+    <div class="f2">
+        <h4>Contact Us</h4>
+        <form>
+            <input type="email" class="form-control" placeholder="Email">
+            <br>
+            <input type="text" class="form-control" id="textarea" placeholder="Message">
+            <br>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+</footer>
+<div class="f3">
+        <h5>© 2024 WrapJoy. All rights reserved.</h5>
+</div>
+
+
+    <script>
+        function get_data(event) {
+            event.preventDefault();
+            const firstName = document.getElementById("firstName").value;
+            const lastName = document.getElementById("lastName").value;
+            alert("Thanks! Your message has been sent, " + firstName + " " + lastName + ".");
+            document.getElementById("contactForm").reset();
+        }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+</body>
+</html>
